@@ -1,6 +1,6 @@
 <div align="center">
 
-# gm. I'm [Your Name] 👾
+# gm. I'm ADoinns 👾
 
 ### Web3 Fullstack Engineer · Smart Contract Developer · DeFi Builder
 
@@ -17,7 +17,7 @@
 
 I'm a fullstack Web3 engineer who builds end-to-end decentralized applications — from smart contracts on-chain to polished frontends that make DeFi feel human.
 
-- 🔭 Currently building: **[Your Project Name]** — describe it in one line
+- 🔭 Currently building: **Raiku**
 - 🌱 Exploring: **ZK proofs / Account Abstraction / L2 infrastructure**
 - 🛠 Background in traditional web (React, Node) before going deep Web3
 - 🤝 Open to: **audits, collaborations, protocol integrations**
